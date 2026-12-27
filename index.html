@@ -120,6 +120,7 @@ footer { border-top: 1px solid var(--line); padding: 28px 0; font-size: 15px; }
       <a href="#interests">관심사</a>
       <a href="#projects">프로젝트</a>
       <a href="#contact">연락</a>
+      <a href="about.html">About Me</a>
     </nav>
   </div>
 </header>
@@ -245,7 +246,7 @@ keys.forEach((btn) => btn.addEventListener("click", () => {
 }));
 
 // 3. 지금 보고 있는 섹션을 메뉴에 표시
-const links = [...menu.querySelectorAll("a")];
+const links = [...menu.querySelectorAll('a[href^="#"]')];
 function markCurrent() {
   const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
   let current = links[0];
